@@ -1,0 +1,1 @@
+# trading212_to_notion
